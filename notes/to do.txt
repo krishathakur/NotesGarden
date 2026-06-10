@@ -1,0 +1,3 @@
+groceries 
+assignments
+pay bills

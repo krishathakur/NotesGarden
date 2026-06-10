@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+notes/
+favorites.json
+
+.vscode/
